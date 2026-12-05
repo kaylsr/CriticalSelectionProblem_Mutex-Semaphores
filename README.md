@@ -1,11 +1,11 @@
 CSCC 32.1 Final Project - Critical Section Problem (Mutex and Semaphores)
 
 MEMBERS
-Obispo
-Perocillo
-Roa
-Sambaan
-Tangcalagan
+- Obispo
+- Perocillo
+- Roa
+- Sambaan
+- Tangcalagan
 
 Files
 - critical_section.py     Python source code
